@@ -1,3 +1,10 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/oai-pmh-bulk-downloader>
+
+
 # oai-pmh-bulk-downloader
 
 Quite a number of archives, libraries and similar cultural heritage 
